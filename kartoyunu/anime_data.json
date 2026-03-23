@@ -1,0 +1,27 @@
+{
+    "Naruto": [
+        {"name": "Naruto Uzumaki", "description": "Hokage olmak isteyen ninja.", "edition": 1, "image": "naruto_edition1.png"},
+        {"name": "Sasuke Uchiha", "description": "Uchiha klanının son üyesi.", "edition": 2, "image": "sasuke_edition2.png"},
+        {"name": "Sakura Haruno", "description": "Tıbbi ninja.", "edition": 1, "image": "sakura_edition1.png"}
+    ],
+    "One Piece": [
+        {"name": "Monkey D. Luffy", "description": "Gümüş Maymun ailesinin lideri.", "edition": 2, "image": "luffy_edition2.png"},
+        {"name": "Roronoa Zoro", "description": "Üç kılıç kullanan savaşçı.", "edition": 1, "image": "zoro_edition1.png"},
+        {"name": "Nami", "description": "Hırsız ve navigatör.", "edition": 2, "image": "nami_edition2.png"}
+    ],
+    "Dragon Ball": [
+        {"name": "Goku", "description": "Saiyan savaşçısı.", "edition": 1, "image": "goku_edition1.png"},
+        {"name": "Vegeta", "description": "Saiyan prensi.", "edition": 2, "image": "vegeta_edition2.png"},
+        {"name": "Piccolo", "description": "Namekian savaşçısı.", "edition": 1, "image": "piccolo_edition1.png"}
+    ],
+    "Attack on Titan": [
+        {"name": "Eren Yeager", "description": "Özgürlük için savaşan genç.", "edition": 2, "image": "eren_edition2.png"},
+        {"name": "Mikasa Ackerman", "description": "Eren'in koruyucusu.", "edition": 1, "image": "mikasa_edition1.png"},
+        {"name": "Levi Ackerman", "description": "İnsanlık için en güçlü asker.", "edition": 2, "image": "levi_edition2.png"}
+    ],
+    "My Hero Academia": [
+        {"name": "Izuku Midoriya", "description": "Deku, süper güçsüz kahraman.", "edition": 1, "image": "deku_edition1.png"},
+        {"name": "Katsuki Bakugo", "description": "Patlayıcı süper güçlü öğrenci.", "edition": 2, "image": "bakugo_edition2.png"},
+        {"name": "Ochaco Uraraka", "description": "Yerçekimi manipülasyonu yapan kız.", "edition": 1, "image": "uraraka_edition1.png"}
+    ]
+}
